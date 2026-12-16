@@ -1,2 +1,5 @@
 # myfirstrepo
-editing on VM
+# editing on VM
+# release checklist
+ - view
+ - test
